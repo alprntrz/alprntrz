@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:MAIL_ADRESIN">
+  <a href="mailto:alperenterzi7@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
   <a href="LINKEDIN_URL">
@@ -46,8 +46,8 @@
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KULLANICI_ADIN&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KULLANICI_ADIN&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="most used languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alprntrz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alprntrz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="most used languages"/>
 </p>
 
 <p align="center">
